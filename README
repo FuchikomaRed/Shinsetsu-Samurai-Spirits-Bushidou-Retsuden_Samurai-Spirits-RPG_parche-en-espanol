@@ -1,0 +1,92 @@
+Shinsetsu Samurai Spirits: Bushidou Retsuden — Traducción al español
+
+Traducción no oficial al español de España de 真説サムライスピリッツ 武士道烈伝 (PlayStation, SLPS-00814, Japón, SNK 1997).
+
+Versión del parche: v1.0 · Fecha: 2026-11-25
+
+Qué incluye
+
+Todo el guion: prólogos de los ocho protagonistas, las dos historias («La flor que llora» y «El cielo maligno»), las historias cortas de cada personaje, finales y el programa especial «Esto es la tienda».
+Menús, combate, técnicas, objetos, equipo, tiendas, nombres de lugar y de enemigo.
+Mensajes del sistema y de la tarjeta de memoria.
+Fuente ampliada con tildes, ñ, ¿ y ¡ (el texto se compone al vuelo: el japonés restante no se ve afectado).
+Textos gráficos redibujados: logotipo del título («SAMURAI SPIRITS — La verdadera leyenda del Bushido»), menú del título, carteles de las tiendas, marcador y botones de combate, pantalla de ajuste de imagen, rótulos de la selección de personaje y el rótulo de pincel «¡Corta!».
+Qué necesitas
+
+Tu propia copia del juego. No se incluye.
+Comprueba que tu imagen coincide con la versión Redump:
+Archivo	SHA-1	CRC32
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 1).bin	7f1f66f75189e1be3e5909330a7d0a4a2863f9e6	207309bc
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 2).bin	bdf431028e61f3edd9b507bb6756c1c0f87ae95f	7023155b
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 3).bin	3b60e5eaaedb0e2e0247be85244782b8be597cf4	a1fd605a
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 4).bin	b3cc95636253c271ee55dcabeff8d6ea50cd84b8	b8b1eebd
+El parche solo modifica la pista 1 (datos). Las pistas de audio se copian tal cual.
+Si tu copia está en un único .bin con todas las pistas, no pasa nada: el aplicador la reconoce.
+Instalación
+
+Windows
+
+Descarga y descomprime el último archivo de Releases.
+Copia tu .cue y tus .bin del juego en la carpeta parche.
+Haz doble clic en Aplicar_en_Windows.bat (necesita Python 3).
+Se crearán … (ES).bin y … (ES).cue en la misma carpeta.
+Alternativa manual: abre Delta Patcher, elige tu (Track 1).bin, el archivo .bps y pulsa Apply patch. Conserva los (Track 2–4).bin originales junto al .cue.
+
+macOS
+
+Descarga y descomprime el último archivo de Releases.
+Copia tu .cue y tus .bin del juego en la carpeta parche.
+Haz doble clic en Aplicar_en_Mac.command.
+Si macOS lo bloquea: clic derecho → Abrir → Abrir.
+Si no tienes Python 3, el script te indicará cómo instalarlo.
+Se crearán … (ES).bin y … (ES).cue.
+Alternativa en Terminal (macOS):
+
+python3 aplicar_traduccion.py "/ruta/completa/a/Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan).cue"
+Linux
+
+python3 aplicar_traduccion.py "/ruta/completa/a/Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan).cue"
+Resultado esperado (pista de datos traducida): SHA-1 46af0cb8d996aae871d6a82df40d35ae04c953e1, CRC32 6409765e. El aplicador lo comprueba solo.
+
+Cómo jugar
+
+Probado en RetroArch con PCSX ReARMed (BIOS SCPH-5500). Carga el archivo (ES).cue. Activa la tarjeta de memoria para poder guardar.
+
+Decisiones de traducción
+
+Elemento	Decisión	Motivo
+Nombres de personaje	Nombres occidentales oficiales de la saga (Haohmaru, Nakoruru, Galford, Ukyo, Genjuro, Cham Cham…)	Preferencia del proyecto
+Técnicas con nombre japonés	Romanizadas («Kogetsuzan», «Tenha Danku Retsuzan»)	Como en las versiones occidentales
+Logotipo del título	«SAMURAI SPIRITS — La verdadera leyenda del Bushido» redibujado	Decisión del proyecto
+Moneda 金	Icono «¤» en listas; «oro» en diálogo	No cabía «oro» en las cajas de la tienda
+Nombres de objeto en la tienda	Abreviados a 12 letras («Pol.», «Sand.», «Esenc.»)	Ancho de la lista
+Vídeo de apertura (caligrafía 斬れ / 死…)	Se mantiene en japonés	Texto incrustado en el vídeo; previsto para una versión posterior
+Créditos finales	Se mantienen	Ya están en inglés
+Noren, banderolas e ilustraciones caligrafiadas	Se mantienen	Decorado
+SNK・フジテレビ・ASATSU	Se mantiene	Créditos de empresa
+Título del guardado en el gestor de la tarjeta	Se mantiene en japonés	Lo muestra la BIOS de la consola
+Glosario completo: docs/glosario_v1.0.csv · Voces de los personajes: docs/criterios_de_estilo.md
+
+Problemas conocidos
+
+Las partidas guardadas con versiones de prueba anteriores pueden mostrar en la ficha el nombre del lugar en japonés hasta que vuelvas a guardar.
+El vídeo de apertura conserva sus rótulos en japonés.
+Es una primera versión: el juego es muy largo y no se ha podido recorrer entero. Si encuentras texto sin traducir, cortado o una errata, repórtalo (ver abajo).
+Cómo reportar un fallo
+
+Abre un issue con la plantilla «Reportar fallo» (docs/reportar_fallo.md) e incluye:
+
+Versión del parche y emulador/consola, con versión y núcleo.
+Dónde ocurre: historia, personaje, pantalla, qué estabas haciendo.
+Qué esperabas y qué viste: texto cortado, sin traducir, errata, cuelgue, etc.
+Captura de pantalla y, si puedes, partida guardada o estado de RetroArch justo antes del fallo.
+Si es un cuelgue: ¿ocurre también con el juego original?
+Erratas y sugerencias de estilo también son bienvenidas.
+
+Créditos
+
+Traducción, herramientas y pruebas: FuchikomaRed
+Fuentes usadas: Kaushan Script (SIL Open Font License) para los rótulos caligrafiados; fuentes de píxeles propias.
+Aviso legal
+
+Proyecto de aficionados sin ánimo de lucro, no afiliado a SNK, Fuji Television ni ASATSU. No se distribuye ningún contenido con derechos de autor: solo diferencias binarias. Necesitas tu propia copia legal del juego.
